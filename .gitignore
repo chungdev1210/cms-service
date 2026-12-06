@@ -1,0 +1,39 @@
+# Gradle
+.env
+.env.*
+!.env.example
+.local/
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Local JARs bundled temporarily — cần giữ trên git
+!src/libs/
+!src/libs/*.jar
+
+# IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans
+.sts4-cache/
+.apt_generated/
+out/
+bin/
+
+# Logs
+*.log
+*.out.log
+*.err.log
+
+# OS
+.DS_Store
+Thumbs.db

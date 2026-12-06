@@ -1,0 +1,12 @@
+.env
+.env.*
+.git
+.gradle
+.idea
+src
+docs
+scripts
+build/classes
+build/reports
+build/test-results
+build/tmp
